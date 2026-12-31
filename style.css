@@ -10,6 +10,10 @@ html {
 }
 
 body {
+    font-family: Arial, "Microsoft YaHei", sans-serif;
+}
+
+body {
     background-color: #151515;
     color: white;
     font-family: Georgia, serif;
