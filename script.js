@@ -1,2 +1,2 @@
 
-console.log("Welcome to Evan's website YAY!");
+console.log("Welcome to Evan's website");
